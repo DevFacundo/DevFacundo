@@ -1,10 +1,4 @@
-¡Entendido, Facundo! Vamos a darle otra vuelta de tuerca a tu README para que tenga la información de contacto más accesible, arreglar lo que se rompió y darle un toque aún más pro.
 
-Usaremos el perfil de Ezequiel como inspiración para el contacto, pero manteniendo tu estilo deBackend serio y estructurado.
-
-Aquí tienes el código actualizado para que lo copies y pegues en tu README.md (reemplaza todo el contenido anterior):
-
-Markdown
 # 👨‍💻 Facundo Aguilera | Backend Developer
 
 <p align="left">
@@ -13,8 +7,6 @@ Markdown
 </p>
 
 ---
-
-> "Architecture is about the important stuff. Whatever that is."
 
 Backend Developer de Mar del Plata, Argentina. Enfocado en la construcción de APIs robustas, escalables y seguras. Me apasiona el diseño de sistemas, la optimización de bases de datos y la implementación de soluciones limpias utilizando el ecosistema de **Java & Spring Boot**, sin descuidar la calidad con **TDD**.
 
@@ -55,16 +47,3 @@ Sistema de gestión administrativa para complejos deportivos con un enfoque modu
 * ⚙️ Fuerte creyente en los principios **SOLID** y en escribir código que otros disfruten leer.
 * 📡 Experimentado en el consumo y creación de **Webhooks** para integraciones asíncronas.
 * 🧪 Foco en la **calidad del código** a través de pruebas unitarias y de integración exhaustivas.
-
----
-
-### 📊 Engagement & Stats
-
-<p align="left">
-  <a href="https://github.com/DevFacundo">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevFacundo&layout=compact&theme=vision-friendly-dark&hide_border=true&langs_count=7" alt="Top Langs" />
-  </a>
-  <a href="https://github.com/DevFacundo">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=DevFacundo&show_icons=true&theme=vision-friendly-dark&hide_border=true&count_private=true" alt="Facundo's Stats" />
-  </a>
-</p>
