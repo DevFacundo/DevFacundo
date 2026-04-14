@@ -1,4 +1,3 @@
-
 # 👨‍💻 Facundo Aguilera | Backend Developer
 
 <p align="left">
@@ -8,7 +7,7 @@
 
 ---
 
-Backend Developer de Mar del Plata, Argentina. Enfocado en la construcción de APIs robustas, escalables y seguras. Me apasiona el diseño de sistemas, la optimización de bases de datos y la implementación de soluciones limpias utilizando el ecosistema de **Java & Spring Boot**, sin descuidar la calidad con **TDD**.
+Backend Developer de Mar del Plata, Argentina 🌊. Enfocado en la construcción de APIs robustas y escalables, aplicando **Clean Code** y garantizando la confiabilidad del sistema mediante **JUnit y Mockito**. Cuando no estoy codeando, probablemente me encuentres surfeando o viajando 🏄‍♂️✈️.
 
 ---
 
@@ -17,7 +16,7 @@ Backend Developer de Mar del Plata, Argentina. Enfocado en la construcción de A
 | Area | Technologies |
 | :--- | :--- |
 | **Languages** | `Java (17/21)`, `SQL` |
-| **Backend** | `Spring Boot 3.x`, `Spring Security`, `JPA / Hibernate`, `REST APIs`, `Webhooks` |
+| **Backend** | `Spring Boot 3.x`, `Spring Security`, `JPA / Hibernate`, `REST APIs` |
 | **Testing** | `JUnit 5`, `Mockito` |
 | **Database** | `PostgreSQL`, `MySQL` |
 | **Frontend** | `Angular` |
@@ -27,23 +26,35 @@ Backend Developer de Mar del Plata, Argentina. Enfocado en la construcción de A
 
 ### 🚀 High-Impact Projects
 
-#### 💎 Dinno – Multi-tenant SaaS
+#### 💎 [Dinno – Multi-tenant SaaS](https://dinno.com.ar)
 Plataforma integral para gastronomía con arquitectura de aislamiento de datos por tenant.
 * **Desafío Técnico:** Implementación de un core de pagos dinámico mediante los patrones **Strategy** y **Factory**, permitiendo el intercambio de pasarelas (Mercado Pago Bricks/Pro) sin afectar el dominio.
-* **Seguridad:** Gestión avanzada de credenciales y securización de endpoints con Spring Security.
-* **Calidad:** Cobertura de tests unitarios y de integración con **JUnit** y **Mockito**.
+* **Seguridad:** Gestión avanzada de credenciales y securización de endpoints.
+* **Testing:** Cobertura de lógica de negocio con JUnit y Mockito.
 
-#### 🏋️ Gym Management API
+#### 🏋️ [Gym Management API](https://github.com/DevFacundo/gym-management-API)
 Sistema de gestión administrativa para complejos deportivos con un enfoque modular.
-* **Estructura:** Implementación estricta de **DTO Pattern** y **Mappers** para el desacoplamiento de entidades y respuestas de API.
-* **Testing:** Desarrollo guiado por pruebas (TDD) para la lógica de membresías y pagos.
+* **Estructura:** Implementación estricta de **DTO Pattern** y **Mappers** para el desacoplamiento de entidades.
+* **Calidad:** Validaciones de dominio y tests unitarios integrados.
 * **Stack:** Java, Spring Boot, Spring Data JPA, Maven.
+
+#### 🏠 [Java Property Management](https://github.com/DevFacundo/java-property-management)
+Backend desarrollado para la gestión eficiente de propiedades y alquileres.
+* **Key Work:** Lógica de filtrado avanzado y persistencia de datos relacionales.
 
 ---
 
 ### ⚡ Technical Contributions & Insights
 
-* 🛡️ Experto en integración de **Spring Security** para protección de recursos y control de acceso.
-* ⚙️ Fuerte creyente en los principios **SOLID** y en escribir código que otros disfruten leer.
-* 📡 Experimentado en el consumo y creación de **Webhooks** para integraciones asíncronas.
-* 🧪 Foco en la **calidad del código** a través de pruebas unitarias y de integración exhaustivas.
+* 🛡️ Integración de **Spring Security** para protección de recursos.
+* ⚙️ Aplicación de principios **SOLID** para un código mantenible.
+* 📡 Creación y consumo de **Webhooks** para integraciones asíncronas.
+
+---
+
+### 📊 Engagement & Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevFacundo&layout=compact&theme=vision-friendly-dark&hide_border=true&langs_count=7" alt="Top Langs" />
+  <img src="https://github-readme-stats.vercel.app/api?username=DevFacundo&show_icons=true&theme=vision-friendly-dark&hide_border=true&count_private=true" alt="Facundo's Stats" />
+</p>
