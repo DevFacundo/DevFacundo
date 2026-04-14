@@ -7,7 +7,8 @@
 
 ---
 
-Backend Developer de Mar del Plata, Argentina 🌊. Enfocado en la construcción de APIs robustas y escalables, aplicando **Clean Code** y garantizando la confiabilidad del sistema mediante **JUnit y Mockito**. Cuando no estoy codeando, probablemente me encuentres surfeando o viajando 🏄‍♂️✈️.
+Mi enfoque principal es el desarrollo **Backend con Java 21 y Spring Boot 3**, gestionando infraestructuras de datos robustas mediante **SQL (MySQL/PostgreSQL)** y garantizando la escalabilidad de las aplicaciones. 
+Soy un apasionado de la resolución de problemas técnicos complejos y de la escritura de **código limpio y mantenible**.
 
 ---
 
